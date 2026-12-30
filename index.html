@@ -4,31 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>My Daily Tasks</title>
-<style>
-body{font-family:Arial,sans-serif;background:#f4f6fb;margin:0;padding:20px;color:#222}
-header,main,footer{max-width:800px;margin:auto}
-header{text-align:center;background:#4f46e5;color:white;padding:25px;border-radius:15px}
-main{background:white;padding:20px;margin-top:20px;border-radius:15px;box-shadow:0 4px 15px #ddd}
-section{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:15px}
-input,select,button{padding:10px;border:1px solid #ccc;border-radius:8px}
-button{background:#4f46e5;color:white;border:none;cursor:pointer}
-button:hover{background:#3730a3}
-ul{list-style:none;padding:0}
-li{background:#f9fafb;padding:14px;margin:10px 0;border-radius:10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-.badge{color:white;padding:3px 9px;border-radius:20px;font-size:12px}
-.low{background:#22c55e}.medium{background:#f59e0b}.high{background:#ef4444}
-.completed{text-decoration:line-through;color:#888}
-footer{text-align:center;padding:15px;font-weight:bold}
-@media (max-width:600px){
-body{padding:10px}
-header{padding:18px}
-main{padding:14px}
-section{flex-direction:column}
-input,select,button{width:100%;box-sizing:border-box}
-li{flex-direction:column;align-items:flex-start}
-h1{font-size:26px}
-}
-</style>
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <header><h1>My Daily Tasks</h1><p>Organize your day, one task at a time.</p></header>
@@ -41,11 +17,11 @@ h1{font-size:26px}
 </section>
 <section><button>All</button><button>Active</button><button>Completed</button></section>
 <ul>
-<li><input type="checkbox"> Complete HTML assignment - 2026-12-30 <span class="badge high">High</span></li>
-<li><input type="checkbox"> Practice CSS styling - 2026-12-31 <span class="badge medium">Medium</span></li>
-<li class="completed"><input type="checkbox" checked> Watch MERN lecture - 2026-12-29 <span class="badge low">Low</span></li>
-<li><input type="checkbox"> Prepare GitHub repository - 2027-01-01 <span class="badge high">High</span></li>
-<li class="completed"><input type="checkbox" checked> Revise JavaScript basics - 2026-12-28 <span class="badge medium">Medium</span></li>
+<li><input type="checkbox"> Complete HTML assignment - 2026-12-30 <span class="badge high">High</span> <button>Edit</button> <button>Delete</button></li>
+<li><input type="checkbox"> Practice CSS styling - 2026-12-31 <span class="badge medium">Medium</span> <button>Edit</button> <button>Delete</button></li>
+<li class="completed"><input type="checkbox" checked> Watch MERN lecture - 2026-12-29 <span class="badge low">Low</span> <button>Edit</button> <button>Delete</button></li>
+<li><input type="checkbox"> Prepare GitHub repository - 2027-01-01 <span class="badge high">High</span> <button>Edit</button> <button>Delete</button></li>
+<li class="completed"><input type="checkbox" checked> Revise JavaScript basics - 2026-12-28 <span class="badge medium">Medium</span> <button>Edit</button> <button>Delete</button></li>
 </ul>
 </main>
 <footer><p>Total Tasks: 5 | Completed: 2 | Remaining: 3</p></footer>
